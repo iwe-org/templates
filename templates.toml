@@ -59,3 +59,9 @@ repository = "https://github.com/iwe-org/journal-template"
 rev = "c5e25034b61511c11de3fdd2bc1fc68a3c2ac3dd"
 version = "1.0.0"
 path = ""
+
+[pkm-workspace]
+repository = "https://github.com/iwe-org/pkm-workspace"
+rev = "c6ee76d5c084614ae181bc36b6806da9bb1faffa"
+version = "1.0.0"
+path = ""
